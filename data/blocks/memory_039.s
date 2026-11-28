@@ -1,0 +1,20 @@
+    xor t0, t0, a3
+    sd t5, 16(a1)
+    sd t3, 48(a1)
+    sw t2, 48(a1)
+    sd t2, 8(a0)
+    sw a3, 16(a1)
+    sw t6, 0(a0)
+    lw a4, 48(a0)
+    addi a5, a5, 31
+    lw t4, 24(a0)
+    lw t4, 0(a1)
+    sw t1, 56(a0)
+    ld t4, 16(a1)
+    lw t6, 8(a0)
+    ld a5, 8(a1)
+    sw a5, 56(a1)
+    ld a5, 0(a0)
+    add a2, a4, t2
+    sw t1, 24(a1)
+    lw t3, 40(a0)

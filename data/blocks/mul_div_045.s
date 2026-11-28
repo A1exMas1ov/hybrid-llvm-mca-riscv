@@ -1,0 +1,14 @@
+    and t5, t5, t0
+    rem t1, t5, a3
+    slli t5, t1, 6
+    rem t0, t6, a5
+    rem t6, t1, a5
+    div t1, a5, a2
+    mul t0, t3, t0
+    rem t3, a2, t6
+    rem a5, t4, a2
+    div t0, t0, t5
+    rem t0, t6, t1
+    rem a5, a3, a2
+    addi a3, t2, 10
+    mul a2, a5, t0

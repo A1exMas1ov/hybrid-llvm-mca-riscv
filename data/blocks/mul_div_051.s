@@ -1,0 +1,13 @@
+    rem a3, t4, a2
+    rem t1, t3, a2
+    div t2, t4, t1
+    div t1, t2, a2
+    mul a3, a5, t0
+    rem a3, t2, a2
+    div a5, t0, t4
+    mul t3, a3, a5
+    rem t5, a5, a5
+    or a2, a4, a3
+    div a4, t2, t4
+    div t3, a2, t5
+    and t0, t2, t2

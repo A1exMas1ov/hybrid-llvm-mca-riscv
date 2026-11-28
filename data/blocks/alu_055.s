@@ -1,0 +1,12 @@
+    addi t3, a5, 3
+    and t6, t5, t5
+    xor a4, a3, t2
+    add t0, t5, t4
+    or t0, a2, t3
+    sub t2, t1, t4
+    addi a3, t0, 50
+    or t5, t2, t5
+    xor t5, a4, a4
+    sub a4, t2, a2
+    add a3, t4, t1
+    add t0, t3, a3

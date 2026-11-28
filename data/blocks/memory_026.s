@@ -1,0 +1,10 @@
+    slli a5, t2, 3
+    ld t5, 48(a1)
+    ld a3, 48(a0)
+    sw t4, 56(a0)
+    lw t4, 16(a1)
+    sw t5, 8(a0)
+    sw a5, 16(a1)
+    ld t2, 0(a1)
+    lw a5, 48(a0)
+    sd t4, 16(a1)

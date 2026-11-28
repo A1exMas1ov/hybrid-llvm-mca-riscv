@@ -1,0 +1,15 @@
+    rem t0, t1, t0
+    mul t0, t0, t4
+    sub a2, t0, t1
+    and t0, a2, t5
+    xor t1, t0, t0
+    sub t1, t1, t1
+    add a5, t1, a2
+    sub t2, a5, a2
+    add a4, t2, a4
+    sub a2, a4, t1
+    and t6, a2, t6
+    addi a2, t6, 9
+    addi t4, a2, 35
+    addi t0, t4, 31
+    addi a2, t0, 56

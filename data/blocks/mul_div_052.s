@@ -1,0 +1,15 @@
+    sub a3, t4, a5
+    xor t2, t3, a4
+    div t5, t2, t3
+    mul a5, t5, t5
+    div a3, t2, a3
+    mul t6, a2, t2
+    or t5, t2, a3
+    rem t4, a2, t4
+    or a4, a5, a2
+    mul a2, t0, t2
+    mul t4, t0, t6
+    mul a2, t5, t1
+    rem a5, t3, a4
+    div t3, t0, t1
+    div a5, a5, t1

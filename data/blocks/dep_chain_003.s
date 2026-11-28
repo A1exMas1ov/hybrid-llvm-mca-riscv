@@ -1,0 +1,12 @@
+    xor t3, t1, t0
+    or a2, t3, a5
+    slli t6, a2, 7
+    addi a2, t6, 50
+    slli t2, a2, 7
+    rem t5, t2, t6
+    and a4, t5, a5
+    addi a4, a4, 31
+    add t5, a4, a4
+    addi a4, t5, 18
+    and a2, a4, t1
+    sub t5, a2, t4

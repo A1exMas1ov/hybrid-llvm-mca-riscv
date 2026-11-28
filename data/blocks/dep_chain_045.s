@@ -1,0 +1,12 @@
+    xor t3, t5, t4
+    addi a3, t3, 53
+    add t1, a3, a3
+    xor a2, t1, a4
+    add t6, a2, t4
+    sub a4, t6, a2
+    mul t4, a4, t4
+    sub a4, t4, t1
+    and t3, a4, a5
+    sub t2, t3, t3
+    rem t5, t2, a2
+    addi t3, t5, 13

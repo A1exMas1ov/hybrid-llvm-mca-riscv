@@ -1,0 +1,13 @@
+    slli t6, t0, 5
+    div a3, a3, t0
+    rem t5, t5, t1
+    and t4, t0, a5
+    mul a4, a4, t6
+    mul t4, t5, t0
+    mul a2, t3, t5
+    div t3, a3, t4
+    div t0, t3, t1
+    mul a2, a3, t2
+    div a3, t4, t5
+    mul a3, a5, t2
+    mul a2, t6, a3

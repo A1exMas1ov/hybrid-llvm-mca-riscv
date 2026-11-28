@@ -1,0 +1,11 @@
+    or a5, t1, t5
+    sub t2, a3, t2
+    addi t6, a3, 16
+    sub a3, t2, t5
+    slli t3, t5, 7
+    or t1, t4, t4
+    or t2, a5, t1
+    or a3, a5, t2
+    or t2, a5, t5
+    addi a4, t0, 11
+    slli t0, a5, 6

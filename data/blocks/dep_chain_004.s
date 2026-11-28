@@ -1,0 +1,10 @@
+    and a5, t6, t2
+    add t2, a5, a2
+    slli t1, t2, 7
+    or t0, t1, t6
+    and a5, t0, t6
+    add t0, a5, a4
+    slli a2, t0, 7
+    mul a3, a2, t2
+    add t6, a3, t2
+    slli t0, t6, 2

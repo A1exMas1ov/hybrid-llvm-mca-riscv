@@ -1,0 +1,11 @@
+    div t3, t1, t4
+    mul a5, t3, a3
+    and t5, t6, t0
+    rem t5, t1, a3
+    div t4, a4, a3
+    div a5, t6, t5
+    mul a3, t4, t6
+    xor t3, a3, a2
+    sub a4, t0, a2
+    mul a3, a5, t4
+    mul t2, t5, a4

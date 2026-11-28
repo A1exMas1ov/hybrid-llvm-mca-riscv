@@ -1,0 +1,13 @@
+    xor t3, t3, t3
+    slli t4, t4, 3
+    xor a2, t5, t4
+    and t1, a4, t6
+    xor t5, t2, t1
+    and t5, a2, t3
+    or t3, a3, t4
+    or t2, t1, t3
+    or t3, t0, t3
+    and a5, t3, t5
+    sub a2, t1, t0
+    and a3, t2, a2
+    slli a5, t3, 3

@@ -1,0 +1,9 @@
+    sub t5, t2, t5
+    xor t6, a3, t4
+    slli t2, t0, 5
+    add a3, t3, t2
+    sub t1, t0, t2
+    add t3, t6, a4
+    addi a4, t4, 3
+    slli t1, t3, 7
+    slli t2, t1, 1

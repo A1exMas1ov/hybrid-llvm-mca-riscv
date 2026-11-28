@@ -1,0 +1,20 @@
+    sw t6, 0(a0)
+    ld t1, 56(a0)
+    ld t5, 40(a1)
+    sd t6, 32(a0)
+    lw t5, 8(a0)
+    sd t1, 40(a0)
+    sw t3, 40(a0)
+    addi t0, t4, 15
+    ld t1, 32(a1)
+    ld t2, 56(a0)
+    add a4, t6, a3
+    sd a5, 56(a1)
+    ld t3, 8(a1)
+    sw a3, 24(a1)
+    lw a2, 0(a0)
+    lw t3, 56(a1)
+    sw t4, 56(a1)
+    and t3, t5, a4
+    lw t3, 8(a1)
+    sw t2, 56(a0)

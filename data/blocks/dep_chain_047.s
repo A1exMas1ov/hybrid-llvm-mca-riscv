@@ -1,0 +1,10 @@
+    rem t1, a2, t2
+    sub a4, t1, t3
+    slli t2, a4, 1
+    addi t5, t2, 35
+    sub a4, t5, t5
+    mul t3, a4, t3
+    add a5, t3, t2
+    add t6, a5, t2
+    add a5, t6, a2
+    mul a3, a5, a4

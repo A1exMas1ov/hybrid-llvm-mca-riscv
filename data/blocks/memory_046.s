@@ -1,0 +1,16 @@
+    sub a4, t2, t4
+    ld t4, 32(a0)
+    ld t6, 8(a1)
+    ld a2, 40(a1)
+    addi a2, t0, 54
+    sd a4, 32(a0)
+    lw t0, 48(a1)
+    lw t0, 8(a1)
+    sw t4, 56(a0)
+    ld t3, 16(a0)
+    sw t4, 32(a0)
+    lw t1, 8(a0)
+    ld t3, 8(a0)
+    lw t4, 48(a0)
+    sw a4, 56(a1)
+    sw t2, 16(a0)

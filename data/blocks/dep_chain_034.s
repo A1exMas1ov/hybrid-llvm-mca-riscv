@@ -1,0 +1,11 @@
+    slli t0, t2, 4
+    and t6, t0, a5
+    or t1, t6, t0
+    and a4, t1, t6
+    and t6, a4, t5
+    slli t5, t6, 4
+    xor t5, t5, a3
+    and t3, t5, a5
+    addi t1, t3, 3
+    add t2, t1, t2
+    sub t5, t2, t1

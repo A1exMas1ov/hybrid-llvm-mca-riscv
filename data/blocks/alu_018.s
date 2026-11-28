@@ -1,0 +1,10 @@
+    slli t4, t0, 3
+    addi t0, a4, 64
+    xor t4, t3, t3
+    sub a5, t3, a5
+    xor t1, a5, a2
+    sub t0, a4, t1
+    addi t4, t5, 26
+    slli t2, a3, 5
+    slli a3, t4, 7
+    slli a2, t4, 7

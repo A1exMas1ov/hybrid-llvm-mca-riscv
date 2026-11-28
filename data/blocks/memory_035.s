@@ -1,0 +1,17 @@
+    lw t4, 8(a0)
+    lw a4, 0(a1)
+    ld a2, 56(a0)
+    sw t0, 40(a0)
+    sd t1, 40(a0)
+    lw t2, 8(a1)
+    sw t3, 24(a1)
+    ld a4, 0(a0)
+    ld t1, 32(a1)
+    ld a3, 24(a1)
+    lw a5, 8(a0)
+    lw t0, 48(a0)
+    lw a5, 56(a0)
+    addi t3, t3, 21
+    slli a3, a3, 4
+    sd t4, 40(a1)
+    sw t3, 24(a1)

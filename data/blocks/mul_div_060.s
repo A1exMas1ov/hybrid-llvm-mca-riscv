@@ -1,0 +1,12 @@
+    addi a4, t1, 44
+    rem a3, a2, t6
+    mul a5, t4, a3
+    sub t6, a5, t6
+    rem a3, a2, a5
+    or t2, t0, t2
+    mul a5, a2, t4
+    slli a3, a4, 5
+    mul a3, t3, t5
+    mul t2, a5, t4
+    addi t6, t5, 27
+    xor t4, t4, a5

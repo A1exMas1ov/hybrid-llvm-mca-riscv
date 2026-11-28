@@ -1,0 +1,9 @@
+    mul t0, t1, t0
+    mul t3, a4, t6
+    div t5, a3, a5
+    rem t3, t4, t4
+    xor t4, t4, t0
+    div t5, t6, a4
+    mul t2, t3, t5
+    addi a5, a2, 18
+    rem a2, a3, t5

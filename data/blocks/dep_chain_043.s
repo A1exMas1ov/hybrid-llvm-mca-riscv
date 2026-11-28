@@ -1,0 +1,14 @@
+    slli t3, a2, 3
+    and t1, t3, a3
+    addi t2, t1, 42
+    and a5, t2, t5
+    div a2, a5, t2
+    or a5, a2, t6
+    mul t5, a5, a4
+    div t4, t5, t5
+    addi a5, t4, 6
+    addi t5, a5, 44
+    addi a3, t5, 27
+    add t6, a3, a3
+    add a3, t6, t4
+    sub a3, a3, a5

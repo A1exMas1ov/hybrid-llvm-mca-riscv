@@ -1,0 +1,16 @@
+    rem t5, a4, t3
+    mul t6, a3, t4
+    div a2, t6, t0
+    div a4, t0, a3
+    div t0, t4, t3
+    div t0, t4, a3
+    rem a4, t2, t1
+    div t2, t2, t4
+    rem t3, t3, t4
+    sub t1, a4, t1
+    div t2, a2, a4
+    add t1, a4, a4
+    mul t5, t5, t6
+    mul t3, a5, a4
+    xor a5, a5, a3
+    rem a4, t2, t5

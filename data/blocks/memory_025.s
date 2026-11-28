@@ -1,0 +1,10 @@
+    lw t1, 8(a0)
+    ld a4, 40(a0)
+    or a4, t0, a3
+    sw t6, 40(a1)
+    ld t1, 48(a0)
+    sw t3, 56(a1)
+    ld a5, 0(a0)
+    sw t4, 56(a0)
+    lw t0, 40(a1)
+    sd t0, 16(a0)

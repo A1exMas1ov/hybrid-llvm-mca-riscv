@@ -1,0 +1,15 @@
+    add a4, a5, t5
+    addi a5, a4, 52
+    add a5, a5, t3
+    xor a4, a5, t1
+    mul t4, a4, a2
+    xor t4, t4, t3
+    and t4, t4, a5
+    or t4, t4, a3
+    xor a5, t4, t2
+    div a2, a5, t5
+    addi a4, a2, 41
+    slli t4, a4, 3
+    and a4, t4, t3
+    div t4, a4, t5
+    addi t5, t4, 22

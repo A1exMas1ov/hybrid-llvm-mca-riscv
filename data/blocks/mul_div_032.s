@@ -1,0 +1,15 @@
+    addi t2, t2, 7
+    div a2, t4, a5
+    mul t3, t0, a4
+    and t0, a2, a3
+    or a4, a2, a5
+    div a2, t1, a4
+    mul a3, t4, a4
+    mul t0, t2, t2
+    div t0, t2, t0
+    rem t4, t5, t1
+    div t2, t2, a5
+    rem a4, a4, a3
+    div a4, t5, t0
+    div t5, t5, t6
+    and t6, a3, t2

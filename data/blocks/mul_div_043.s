@@ -1,0 +1,15 @@
+    add t4, t5, t4
+    div a2, a5, t3
+    rem t3, a3, t5
+    mul t5, a3, t0
+    mul t0, t6, t1
+    rem a2, t5, t3
+    div t3, t0, t0
+    mul a4, a5, t3
+    addi a5, t1, 12
+    or t2, t6, t2
+    add t2, t4, a5
+    div t6, a5, t5
+    mul t4, t0, t6
+    mul t4, t4, t2
+    div t3, a4, t6

@@ -1,0 +1,9 @@
+    div t0, t2, t4
+    slli a2, t0, 2
+    addi a2, a2, 19
+    div a5, a2, t5
+    slli t0, a5, 1
+    slli a4, t0, 1
+    xor a2, a4, a3
+    or t2, a2, t4
+    or t0, t2, t5

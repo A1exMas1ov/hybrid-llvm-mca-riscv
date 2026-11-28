@@ -1,0 +1,10 @@
+    addi a5, t0, 30
+    addi a3, t0, 54
+    slli t2, t0, 7
+    slli a2, t2, 1
+    add t0, t4, t5
+    slli t4, a2, 2
+    add a3, a2, t5
+    sub t2, a2, t0
+    sub t5, t4, t2
+    slli a4, a5, 5

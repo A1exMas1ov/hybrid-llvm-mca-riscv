@@ -1,0 +1,14 @@
+    sub a3, t0, t2
+    addi t0, a3, 48
+    and a4, t0, t2
+    or t1, a4, t0
+    mul t1, t1, t0
+    slli t4, t1, 5
+    slli a3, t4, 6
+    and a3, a3, t4
+    mul a3, a3, a3
+    add a2, a3, a4
+    and t5, a2, t6
+    and t6, t5, t3
+    addi t0, t6, 58
+    slli a4, t0, 4

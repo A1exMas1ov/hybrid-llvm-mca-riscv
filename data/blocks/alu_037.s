@@ -1,0 +1,11 @@
+    sub t1, t6, t2
+    addi a2, t5, 34
+    xor t6, t3, t5
+    addi t4, a4, 34
+    add a5, t5, a5
+    and t1, a2, a5
+    xor a3, t4, t5
+    sub a4, t3, a2
+    slli t2, a2, 4
+    addi a3, a2, 32
+    addi a5, a4, 58

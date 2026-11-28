@@ -1,0 +1,17 @@
+    xor a5, t3, t1
+    div a2, t3, a4
+    div t0, t3, t0
+    rem t2, t2, a5
+    rem t2, t0, t2
+    mul a3, t6, a4
+    slli a5, t0, 1
+    rem a2, a2, t2
+    div a4, t2, a4
+    xor t2, a4, t2
+    div a2, a4, a4
+    div t6, t2, t1
+    rem a3, a5, t6
+    or a4, t1, a4
+    rem a3, t1, t1
+    mul a4, a3, t0
+    and a5, a5, t5

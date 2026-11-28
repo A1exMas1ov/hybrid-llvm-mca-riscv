@@ -1,0 +1,15 @@
+    and a4, a5, t2
+    and a2, t2, t5
+    and t3, a2, t4
+    slli t6, t4, 1
+    slli a3, t0, 2
+    addi a5, t1, 4
+    addi t3, t3, 31
+    or t2, a2, t3
+    addi a2, t4, 15
+    add t2, t4, t4
+    slli a4, a5, 4
+    sub t3, t1, t1
+    add t4, a5, a4
+    xor t0, t5, t1
+    and a3, a5, a2

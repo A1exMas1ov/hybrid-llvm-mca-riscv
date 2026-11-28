@@ -1,0 +1,14 @@
+    mul t0, t2, a2
+    rem t6, t1, t4
+    mul t1, t6, t3
+    mul t5, t1, t6
+    rem a5, a4, t1
+    or a2, a2, t2
+    slli t0, a3, 7
+    rem t2, a4, t2
+    mul t1, t6, a5
+    div a3, t6, t6
+    xor t3, t4, t4
+    mul t2, t6, a4
+    rem a3, t4, a3
+    sub a3, a5, a4

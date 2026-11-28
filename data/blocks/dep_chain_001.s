@@ -1,0 +1,10 @@
+    or a2, t1, a2
+    or a5, a2, t6
+    and t2, a5, t5
+    addi a5, t2, 44
+    slli a3, a5, 1
+    and a3, a3, t4
+    rem t0, a3, a5
+    or a5, t0, t5
+    add t5, a5, t5
+    addi t1, t5, 21

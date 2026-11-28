@@ -1,0 +1,15 @@
+    addi a2, a3, 8
+    addi a3, t1, 9
+    or a5, t3, t3
+    add a4, a4, t6
+    xor a5, a4, t4
+    addi t3, a5, 34
+    xor t6, t2, a2
+    or t5, t1, a4
+    or t1, t1, t4
+    addi t2, t5, 48
+    or t4, t2, t4
+    or a4, a5, t4
+    addi a5, t1, 34
+    addi t1, t1, 35
+    xor t4, a4, t3

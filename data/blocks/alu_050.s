@@ -1,0 +1,14 @@
+    sub a4, t0, a2
+    sub t5, t3, t6
+    sub a4, a5, t1
+    slli t1, t2, 3
+    addi t6, t5, 36
+    or a5, t1, a4
+    addi a4, t4, 39
+    sub t3, a3, t6
+    sub t4, a5, a2
+    or t6, t1, t1
+    slli a3, t0, 2
+    or t6, a4, a5
+    addi t2, a2, 3
+    sub a4, t1, t0

@@ -1,0 +1,13 @@
+    and a4, a3, t3
+    and t4, a4, a4
+    add t1, t4, t2
+    addi t2, t1, 6
+    xor t1, t2, t2
+    rem t1, t1, t6
+    add t3, t1, t0
+    xor t1, t3, t4
+    or t6, t1, a4
+    div t4, t6, t3
+    sub t2, t4, t2
+    sub t6, t2, t1
+    slli a4, t6, 7

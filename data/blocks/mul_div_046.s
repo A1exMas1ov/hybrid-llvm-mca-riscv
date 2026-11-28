@@ -1,0 +1,13 @@
+    sub a4, t0, t0
+    mul t4, t1, a2
+    rem t1, t1, t1
+    rem t3, t1, t3
+    rem a5, t6, t5
+    rem a4, a3, t2
+    mul t0, a4, t2
+    mul t4, t2, t6
+    div a3, t2, a2
+    rem t0, t2, t1
+    sub a5, a4, t0
+    add t1, t0, a5
+    div t6, a2, t2

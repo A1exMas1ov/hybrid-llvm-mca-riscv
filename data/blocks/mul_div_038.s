@@ -1,0 +1,11 @@
+    mul t4, a3, a2
+    div t3, a4, t3
+    div t6, t1, t5
+    rem a4, t6, t6
+    div a3, t3, t2
+    mul a4, a2, t1
+    div t5, a3, t1
+    addi t2, t4, 14
+    rem t6, t5, a2
+    mul t1, t3, t2
+    addi a5, t0, 58

@@ -1,0 +1,9 @@
+    add a4, t6, a2
+    xor a5, a3, a2
+    and t3, a5, t1
+    and t0, t2, a2
+    xor t3, t5, t5
+    xor t5, t6, a3
+    and a3, t1, t1
+    add t4, a2, t0
+    slli t4, t6, 2

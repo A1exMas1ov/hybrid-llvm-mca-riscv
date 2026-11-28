@@ -1,0 +1,9 @@
+    xor a2, a5, t5
+    slli t3, a2, 2
+    rem a3, t3, t5
+    mul t0, a3, t5
+    addi a4, t0, 53
+    or t2, a4, t2
+    addi t2, t2, 43
+    and t1, t2, t6
+    xor t6, t1, t2

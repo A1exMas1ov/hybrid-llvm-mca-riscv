@@ -1,0 +1,17 @@
+    add a3, t3, t3
+    add t0, t5, t3
+    and a4, t5, t6
+    sub a5, a2, t3
+    or a3, a3, t6
+    sub a4, t6, a3
+    addi a2, t1, 20
+    slli a5, t2, 5
+    and t1, t6, a3
+    addi t4, a3, 15
+    slli a5, a3, 1
+    add t4, t6, t4
+    add a3, t2, a5
+    sub t4, a5, t2
+    or t5, t2, t0
+    add a4, t5, t5
+    or t4, t3, t1

@@ -1,0 +1,13 @@
+    and t5, a3, a3
+    or t3, a4, t4
+    addi a2, a5, 62
+    and t6, t6, a2
+    sub t1, t1, t1
+    or t2, t4, a3
+    slli t5, t6, 4
+    add a3, a4, a5
+    addi a5, a3, 56
+    and a2, t3, t6
+    xor t6, t1, a5
+    slli t4, t5, 1
+    add t1, t1, t5

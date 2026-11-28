@@ -1,0 +1,14 @@
+    xor a3, t6, t3
+    and t3, a4, t0
+    slli t5, a2, 4
+    slli a5, a5, 1
+    slli t2, a3, 7
+    and t1, a2, t0
+    addi t2, t6, 10
+    and a2, t4, a5
+    slli t1, t5, 3
+    addi a5, a2, 9
+    xor t3, a5, t3
+    addi t1, t6, 57
+    addi t2, t4, 42
+    and t0, t4, t2

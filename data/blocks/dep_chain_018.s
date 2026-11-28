@@ -1,0 +1,15 @@
+    sub a5, t3, t6
+    sub t2, a5, a5
+    addi t2, t2, 4
+    xor a2, t2, t4
+    slli a4, a2, 1
+    slli a2, a4, 1
+    or a3, a2, t2
+    sub t2, a3, t1
+    mul t6, t2, a2
+    rem a2, t6, a2
+    rem t2, a2, t0
+    slli t4, t2, 2
+    or t5, t4, a5
+    addi t1, t5, 17
+    addi t3, t1, 29

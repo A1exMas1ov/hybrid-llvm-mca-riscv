@@ -1,0 +1,13 @@
+    add t5, t4, t2
+    or t6, a2, t6
+    or t1, t0, t1
+    slli a4, a4, 1
+    add t4, t6, a3
+    and t3, a4, t2
+    and t2, t4, t2
+    and t1, t2, t4
+    sub a2, t1, a5
+    and a2, a4, t1
+    and t2, t4, t5
+    slli a4, t6, 4
+    addi t5, t6, 39

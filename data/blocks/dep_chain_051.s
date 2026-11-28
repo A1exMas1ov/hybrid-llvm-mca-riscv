@@ -1,0 +1,13 @@
+    sub t1, t1, a2
+    sub a4, t1, t4
+    and t1, a4, a4
+    sub a4, t1, t1
+    sub t1, a4, t6
+    xor a4, t1, t3
+    slli a5, a4, 3
+    and t0, a5, a4
+    slli t3, t0, 2
+    and t6, t3, t4
+    slli t3, t6, 5
+    rem a2, t3, a4
+    add t3, a2, t6

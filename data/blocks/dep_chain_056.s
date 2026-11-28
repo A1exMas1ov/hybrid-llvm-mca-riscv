@@ -1,0 +1,10 @@
+    sub t3, t6, t3
+    sub t6, t3, t6
+    addi a3, t6, 1
+    and t1, a3, t1
+    slli t3, t1, 1
+    slli t1, t3, 5
+    div t5, t1, a4
+    slli a3, t5, 6
+    or a5, a3, a3
+    sub a5, a5, t3

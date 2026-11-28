@@ -1,0 +1,11 @@
+    or t1, t0, a5
+    sub a3, t1, t6
+    add a4, a3, a4
+    xor a5, a4, a3
+    addi t5, a5, 38
+    sub a4, t5, a2
+    xor t0, a4, t0
+    sub a2, t0, t3
+    addi t3, a2, 2
+    or t4, t3, a2
+    or a2, t4, t3
