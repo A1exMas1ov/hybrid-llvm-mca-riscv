@@ -1,4 +1,4 @@
-# Hybrid-MCA-RISCV (Инструкция для ИИ-агента)
+# Hybrid-MCA-RISCV 
 
 ## 1. Цель проекта
 Исследовательский Python-пайплайн для научной статьи: **гибридная коррекция аналитической модели `llvm-mca` для RISC-V-ядер при малом числе измерений**.
@@ -129,7 +129,7 @@ joblib>=1.3
 
 ---
 
-## 6. Использование (CLI через `main.py`)
+## 6. Использование 
 
 ```bash
 # 1. Сгенерировать базовые блоки всех 5 классов
@@ -148,14 +148,4 @@ python main.py build-dataset --blocks data/blocks/ --mca data/mca_results.csv --
 python main.py experiment --data data/dataset.csv --model ridge
 ```
 
----
-
-## 7. Правила написания кода для агента
-* **Стек:** Python 3.10+, `numpy`, `pandas`, `scikit-learn`, `matplotlib`, `seaborn`, `joblib`.
-* **Стиль:** Пиши простой, прямой и читаемый код без лишних абстракций, сложных паттернов и тяжелых фреймворков.
-* **Порядок реализации:** Реализуй и проверяй модули последовательно:
-  1. `requirements.txt` и структура папок.
-  2. `block_generator.py` + `features.py`.
-  3. `mca_runner.py` + `mock_gem5.py` + `dataset_builder.py`.
-  4. `model.py` + `evaluate.py` + `main.py`.
-* После каждого шага запускай короткую проверку в терминале, чтобы убедиться, что файлы создаются и формат CSV не сломан.
+--
